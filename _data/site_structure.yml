@@ -25,7 +25,11 @@ categories:
   - title: Инфо
     subcategories:
       - title: Изменения в Midnight
-        url: /info/midnight.html     
+        url: /info/midnight.html    
+      - title: Изменения в 12.1
+        url: /2026/07/02/ptr.html
+      - title: Изменения в 12.2
+        url: /info/2026/12/05/ptr12-2.html
       - title: Сокращения
         url: /info/abbrevs.html
         divided: true
